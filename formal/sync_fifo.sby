@@ -1,0 +1,23 @@
+# Formal verification of sync_fifo.
+#   prove: k-induction proof that the assertions hold forever, for any inputs
+#   cover: finds a trace where the FIFO really becomes full
+# Run from this folder:  sby -f sync_fifo.sby
+[tasks]
+prove
+cover
+
+[options]
+prove: mode prove
+cover: mode cover
+cover: depth 20
+
+[engines]
+smtbmc
+
+[script]
+read -formal sync_fifo.sv
+chparam -set DEPTH 4 -set WIDTH 8 sync_fifo
+prep -top sync_fifo
+
+[files]
+../rtl/sync_fifo.sv
