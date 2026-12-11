@@ -31,13 +31,3 @@ An AXI4 DMA controller written in SystemVerilog that moves memory without the CP
 ## Tools
 
 Icarus Verilog / Verilator, cocotb, cocotbext-axi, GTKWave, SymbiYosys.
-
-## Roadmap
-
-- [ ] Week 0 — Toolchain setup, counter + cocotb smoke test
-- [ ] Week 1 — Synchronous FIFO + formal checks
-- [ ] Week 2 — AXI4-Lite control/status registers
-- [ ] Week 3 — Read engine (AR/R) with FSM
-- [ ] Week 4 — Write engine (AW/W/B)
-- [ ] Week 5 — Pipelined burst splitter (4KB boundary) + descriptor list
-- [ ] Week 6 — Constrained-random verification, stalls, error responses, scoreboard
