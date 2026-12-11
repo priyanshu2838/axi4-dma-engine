@@ -1,0 +1,12 @@
+# Simulation outputs
+sim_build/
+__pycache__/
+*.pyc
+results.xml
+*.vcd
+*.fst
+*.vvp
+obj_dir/
+# Formal
+formal/*/
+!formal/*.sby
